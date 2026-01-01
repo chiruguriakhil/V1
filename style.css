@@ -1,0 +1,39 @@
+
+body {
+  margin:0;
+  font-family: serif;
+  background:#fff;
+  text-align:center;
+}
+.page {
+  display:none;
+  min-height:100vh;
+  padding:20px;
+  animation:fade 0.5s;
+}
+.page.active { display:block; }
+.glow-btn {
+  padding:12px 24px;
+  margin:10px;
+  font-size:16px;
+  border:none;
+  border-radius:25px;
+  background:#d6336c;
+  color:white;
+  box-shadow:0 0 15px #ff85a2;
+}
+.danger { background:#555; }
+.btn-row { display:flex; justify-content:center; gap:20px; }
+#lockPopup {
+  display:none;
+  position:fixed;
+  top:0;left:0;right:0;bottom:0;
+  background:rgba(0,0,0,0.6);
+}
+.popup {
+  background:#fff;
+  padding:20px;
+  margin:30% auto;
+  width:250px;
+}
+@keyframes fade { from{opacity:0} to{opacity:1} }
